@@ -21,6 +21,7 @@
 * このゲームの販売、別サイト((github pages等webサーバー)での再公開、ゲーム配信は禁止しています。
   ご理解の程よろしくお願いします。
 
+* 更新情報は[Tumblr](https://www.tumblr.com/ajstyle05org)をご確認ください
 
 # ゲーム概要
 
